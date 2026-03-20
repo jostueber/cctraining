@@ -15,7 +15,12 @@
       "mcp__playwright__browser_click",
       "mcp__playwright__browser_snapshot",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(/Users/johannes.stueber/Documents/claudecode/gh/bin/gh auth:*)",
+      "Bash(/Users/johannes.stueber/Documents/claudecode/gh/bin/gh repo:*)",
+      "Bash(git checkout:*)"
     ]
   }
 }
