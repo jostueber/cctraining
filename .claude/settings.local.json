@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open:*)",
+      "Bash(~/.local/bin/uv run:*)",
+      "Bash(npm run:*)",
+      "Bash(lsof -ti:3000)",
+      "Bash(lsof -ti:8001)",
+      "Bash(claude mcp:*)",
+      "Bash(lsof -ti:3000,8001)",
+      "Bash(xargs kill:*)",
+      "Bash(uv run:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_snapshot",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
